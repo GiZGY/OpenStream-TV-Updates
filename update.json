@@ -1,14 +1,8 @@
 {
-  "versionCode": 2026079017,
-  "versionName": "1.0.20260731_0241",
+  "versionCode": 2026284197,
+  "versionName": "1.0.20261220_1421",
   "apkUrl": "https://github.com/GiZGY/OpenStream-TV-Updates/releases/latest/download/tvbox.apk",
-  "sha256": "f9c04530e1a9192102632dc272d856e3e3408b750938b922905c78d7bd34902c",
-  "notes": "修复从网盘搜索结果直接进入详情时仍显示推广封面的问题。",
-  "mandatory": false,
-  "apkParts": [
-    "https://b57de7ee.openstream-tv-updates.pages.dev/tvbox-2026079017.part-aa",
-    "https://b57de7ee.openstream-tv-updates.pages.dev/tvbox-2026079017.part-ab",
-    "https://b57de7ee.openstream-tv-updates.pages.dev/tvbox-2026079017.part-ac",
-    "https://b57de7ee.openstream-tv-updates.pages.dev/tvbox-2026079017.part-ad"
-  ]
+  "sha256": "a0a39597306fe4f5132af91909186c19ff5c6ab82a19316dfd2474a1e3e8d59c",
+  "notes": "修复部分影片反复转圈、换线路后仍无法播放的问题，改善无后缀视频地址的识别。",
+  "mandatory": false
 }
