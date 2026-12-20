@@ -3,7 +3,7 @@
   "versionName": "1.0.20261220_1421",
   "apkUrl": "https://github.com/GiZGY/OpenStream-TV-Updates/releases/latest/download/tvbox.apk",
   "sha256": "a0a39597306fe4f5132af91909186c19ff5c6ab82a19316dfd2474a1e3e8d59c",
-  "notes": "修复部分影片反复转圈、换线路后仍无法播放的问题，改善无后缀视频地址的识别。",
+  "notes": "四分片下载（约 26 MB）\n修复部分影片转圈、换线路仍无法播放的问题。",
   "mandatory": false,
   "apkParts": [
     "https://raw.githubusercontent.com/GiZGY/OpenStream-TV-Updates/tmp-2026284197-parts-a0a39597/tvbox-2026284197.part-aa",
