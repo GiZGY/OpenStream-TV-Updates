@@ -3,12 +3,12 @@
   "versionName": "1.0.20261220_1421",
   "apkUrl": "https://github.com/GiZGY/OpenStream-TV-Updates/releases/latest/download/tvbox.apk",
   "sha256": "a0a39597306fe4f5132af91909186c19ff5c6ab82a19316dfd2474a1e3e8d59c",
-  "notes": "四分片下载（约 26 MB）\n修复部分影片转圈、换线路仍无法播放的问题。",
+  "notes": "备用线路（四分片，约 26 MB）\n修复部分影片转圈、换线路仍无法播放的问题。",
   "mandatory": false,
   "apkParts": [
-    "https://raw.githubusercontent.com/GiZGY/OpenStream-TV-Updates/tmp-2026284197-parts-a0a39597/tvbox-2026284197.part-aa",
-    "https://raw.githubusercontent.com/GiZGY/OpenStream-TV-Updates/tmp-2026284197-parts-a0a39597/tvbox-2026284197.part-ab",
-    "https://raw.githubusercontent.com/GiZGY/OpenStream-TV-Updates/tmp-2026284197-parts-a0a39597/tvbox-2026284197.part-ac",
-    "https://raw.githubusercontent.com/GiZGY/OpenStream-TV-Updates/tmp-2026284197-parts-a0a39597/tvbox-2026284197.part-ad"
+    "https://dbf14368.openstream-tv-updates.pages.dev/tvbox-2026284197.part-aa",
+    "https://dbf14368.openstream-tv-updates.pages.dev/tvbox-2026284197.part-ab",
+    "https://dbf14368.openstream-tv-updates.pages.dev/tvbox-2026284197.part-ac",
+    "https://dbf14368.openstream-tv-updates.pages.dev/tvbox-2026284197.part-ad"
   ]
 }
